@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>我的观影记录</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="shell">
+    <section class="hero">
+      <span class="kicker">Cinema Archive</span>
+      <h1 id="hero-title">我的观影记录</h1>
+      <p id="hero-subtitle">正在读取飞书多维表格里的片单数据。</p>
+      <div class="summary" id="summary"></div>
+    </section>
+
+    <section class="toolbar">
+      <div class="toolbar-row">
+        <div class="search-wrap">
+          <label class="small" for="search">检索影片</label>
+          <input class="input" id="search" type="search" placeholder="搜索片名、导演、主演、类型或分类">
+        </div>
+        <div class="sort-wrap">
+          <label class="small" for="sort">排序方式</label>
+          <select class="select" id="sort">
+            <option value="rating">按评分</option>
+            <option value="year">按年份</option>
+            <option value="title">按片名</option>
+          </select>
+        </div>
+      </div>
+      <div class="chips">
+        <div class="chip-group">
+          <span class="chip-title">类型</span>
+          <div id="type-chips"></div>
+        </div>
+        <div class="chip-group">
+          <span class="chip-title">分类</span>
+          <div id="category-chips"></div>
+        </div>
+      </div>
+      <div class="notice" id="notice" hidden></div>
+    </section>
+
+    <section class="results-head">
+      <h2>片单陈列</h2>
+      <div class="results-meta" id="results-meta">加载中</div>
+    </section>
+
+    <section class="gallery" id="gallery"></section>
+    <section class="empty" id="empty">当前筛选条件下没有结果，换个关键词或分类试试。</section>
+
+    <div class="footer-note" id="footer-note"></div>
+  </div>
+
+  <div class="modal" id="modal">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modal-close" type="button" aria-label="关闭">×</button>
+      <div class="detail" id="detail"></div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
